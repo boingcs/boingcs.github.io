@@ -83,6 +83,8 @@ footer span{margin-right:auto;color:var(--body)}
 footer a{gap:7px;font-weight:500}
 footer svg{width:15px;height:15px}
 .missing{padding-top:17vh}
+html[lang="zh-CN"] #identity{font-family:"Songti SC","STSong","SimSun",serif;font-weight:600;letter-spacing:.01em;font-size:clamp(62px,6.8vw,95px)}
+html[lang="zh-CN"] #identity span{font-family:var(--serif);font-weight:400;margin-left:.06em}
 :lang(zh-CN) h2{font-family:var(--sans);font-size:clamp(32px,3vw,43px);font-weight:550;letter-spacing:.02em}
 :lang(zh-CN) .lead,:lang(zh-CN) article p,:lang(zh-CN) .notes p{line-height:1.85;letter-spacing:.01em}
 :lang(zh-CN) .kicker{font-family:var(--sans);font-size:15px}
